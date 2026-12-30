@@ -1,18 +1,14 @@
 # All New OS! An easter egg for Android 1.0
 
-Tap **Firmware version** 7 times in **Settings > About phone** to reveal the egg.
+Tap **Firmwhttps://github.com/shado24/Android-1.0-Easter-Egg/agents?author=shado24are version** 7 times in **Settings > About phone** to reveal the egg.
 Tested with the Android 1.0 r2 SDK emulator only. Real Hardware compatibility is unknown.
 
 Unofficial fan project, not affiliated with or endorsed by Google.
 
 ## Folder structure
-
-    apk/AllNewEgg.apk            the easter egg app
-    apk/Settings-patched.apk     modified 1.0 Settings app
     src/                         Android Studio project for the egg
     src/app/src/main/            Java code, manifest and resources
-    settings-patch/              modified smali file from Settings
-    LICENSE-Apache-2.0.txt       license for the Settings app
+    LICENSE       license for the Settings app
 
 ## Requirements
 
