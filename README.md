@@ -1,6 +1,6 @@
 # All New OS! An easter egg for Android 1.0
 
-Tap **Firmwhttps://github.com/shado24/Android-1.0-Easter-Egg/agents?author=shado24are version** 7 times in **Settings > About phone** to reveal the egg.
+Tap **Firmware version** 7 times in **Settings > About phone** to reveal the egg.
 Tested with the Android 1.0 r2 SDK emulator only. Real Hardware compatibility is unknown.
 
 Unofficial fan project, not affiliated with or endorsed by Google.
